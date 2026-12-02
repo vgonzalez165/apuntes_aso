@@ -55,6 +55,7 @@ title: ADMINISTRACIÓN DE SISTEMAS OPERATIVOS (Curso 2026-27)
 |          |                                                                                                            |                |       |
 |          | `PR0501` [Diagnóstico y control de procesos en Linux](./practicas/ut05/pr0501.md)                          | **xx/xx/xxxx** | `RA2` |
 |          | `PR0502` [Inspección, control y diagnóstico de procesos en Windows](./practicas/ut05/pr0502.md)            | **xx/xx/xxxx** | `RA2` |
+|          | `PR0503` [Gestión de procesos con Powershell](./practicas/ut05/pr0503.md)                                  | **xx/xx/xxxx** | `RA2` |
 |          |                                                                                                            |                |       |
 | **UT06** | **GESTIÓN DE TAREAS**                                                                                      |                | `RA3` |
 |          |                                                                                                            |                |       |
