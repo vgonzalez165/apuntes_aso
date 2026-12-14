@@ -58,11 +58,14 @@ title: ADMINISTRACIÓN DE SISTEMAS OPERATIVOS (Curso 2026-27)
 |          | `PR0503` [Gestión de procesos con Powershell](./practicas/ut05/pr0503.md)                                  | **xx/xx/xxxx** | `RA2` |
 |          |                                                                                                            |                |       |
 | **UT06** | **GESTIÓN DE TAREAS**                                                                                      |                | `RA3` |
-|          | [Programación de tareas con `cron`](./apuntes/ut06_tareas/01_cron.md)                                    |                |       |
+|          | [Programación de tareas con `cron`](./apuntes/ut06_tareas/01_cron.md)                                      |                |       |
 |          |                                                                                                            |                |       |
 |          | `PR0601` [Programación de tareas con `cron`](./practicas/ut06/pr0601_cron.md)                              |                |       |
 |          |                                                                                                            |                |       |
 | **UT07** | **ACTIVE DIRECTORY**                                                                                       |                | `RA1` |
+|          |                                                                                                            |                |       |
+|          | `PR0701` [Creación del dominio](./practicas/ut07/pr0701.md)                                                |                | `RA1` |
+|          | `PR0702` [Carpetas personales y compartidas por un grupo](./practicas/ut07/pr0701.md)                      |                | `RA1` |
 |          |                                                                                                            |                |       |
 | **UT08** | **INTEGRACIÓN DE SISTEMAS HETEROGÉNEOS**                                                                   |                | `RA6` |
 |          |                                                                                                            |                |       |
