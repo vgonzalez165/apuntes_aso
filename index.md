@@ -64,6 +64,9 @@ title: ADMINISTRACIÓN DE SISTEMAS OPERATIVOS (Curso 2026-27)
 |          |                                                                                                            |                |       |
 | **UT07** | **ACTIVE DIRECTORY**                                                                                       |                | `RA1` |
 |          |                                                                                                            |                |       |
+|          | `PR0701` [Creación del dominio](./practicas/ut07/pr0701.md)                                                |                | `RA1` |
+|          | `PR0702` [Carpetas personales y compartidas por un grupo](./practicas/ut07/pr0701.md)                      |                | `RA1` |
+|          |                                                                                                            |                |       |
 | **UT08** | **INTEGRACIÓN DE SISTEMAS HETEROGÉNEOS**                                                                   |                | `RA6` |
 |          |                                                                                                            |                |       |
 |          | **PROYECTO**                                                                                               |                |       |
